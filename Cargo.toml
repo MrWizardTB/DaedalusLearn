@@ -1,0 +1,38 @@
+[package]
+name = "daedalus-learn"
+version = "4.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT OR Apache-2.0"
+description = "Daedalus Learn: programming tasks checked on your machine, with a skills memory that stays local"
+publish = false
+
+[lib]
+name = "daedalus_learn"
+path = "src/lib.rs"
+
+[[bin]]
+name = "daedalus-learn"
+path = "src/main.rs"
+
+[dependencies]
+# The IDE's own layers, for its theme, widgets and config folders. Built
+# without an edition feature (the all-languages layer), like Daedalus HUB.
+daedalus-core = { path = "../DaedalusRust/crates/daedalus-core" }
+daedalus-ui = { path = "../DaedalusRust/crates/daedalus-ui" }
+eframe = "0.37"
+egui = "0.37"
+# Skills memory (already on the approved list: the IDEs' Database window uses it).
+rusqlite = { version = "0.41", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+lto = "thin"

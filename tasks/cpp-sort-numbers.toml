@@ -1,0 +1,29 @@
+id = "cpp-sort-numbers"
+title = "Sort and deduplicate"
+track = "Programming"
+language = "cpp"
+level = 2
+skills = ["sorting", "vectors", "stl"]
+prompt = """
+Read integers until end of input. Print them sorted ascending without
+duplicates, separated by single spaces.
+"""
+hint = "std::sort, then std::unique + erase."
+starter = """
+#include <iostream>
+#include <vector>
+
+int main() {
+    std::vector<long long> v;
+    long long x;
+    while (std::cin >> x) v.push_back(x);
+}
+"""
+
+[[case]]
+input = "5 3 5 1 3\n"
+output = "1 3 5"
+
+[[case]]
+input = "-2\n10\n-2\n"
+output = "-2 10"

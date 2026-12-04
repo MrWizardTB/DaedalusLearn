@@ -1,0 +1,22 @@
+id = "js-max"
+title = "Largest number"
+track = "Web Development"
+language = "javascript"
+level = 1
+skills = ["arrays", "input"]
+prompt = """
+Read integers separated by spaces on one line (Node.js) and print the largest.
+"""
+hint = "Math.max(...numbers) — after turning the words into numbers with Number."
+starter = """
+const input = require("fs").readFileSync(0, "utf8");
+const numbers = input.trim().split(/\\s+/).map(Number);
+"""
+
+[[case]]
+input = "3 9 -2 7\n"
+output = "9"
+
+[[case]]
+input = "-5 -1 -9\n"
+output = "-1"

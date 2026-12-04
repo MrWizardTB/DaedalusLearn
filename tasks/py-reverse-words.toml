@@ -1,0 +1,21 @@
+id = "py-reverse-words"
+title = "Reverse the words"
+track = "Programming"
+language = "python"
+level = 1
+skills = ["strings", "lists"]
+prompt = """
+Read a line and print its words in reverse order, separated by single spaces.
+"""
+hint = "line.split() splits on any whitespace; ' '.join(...) puts them back."
+starter = """
+line = input()
+"""
+
+[[case]]
+input = "the quick brown fox\n"
+output = "fox brown quick the"
+
+[[case]]
+input = "  one   two  \n"
+output = "two one"

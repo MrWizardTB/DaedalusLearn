@@ -1,0 +1,33 @@
+id = "go-count-lines"
+title = "Lines, words, characters"
+track = "IT and Software"
+language = "go"
+level = 2
+skills = ["input", "strings", "counting"]
+prompt = """
+Read text until end of input and print three numbers on one line: lines,
+words and characters (bytes), like `wc`.
+"""
+hint = "io.ReadAll(os.Stdin); count '\\n' for lines and strings.Fields for words."
+starter = """
+package main
+
+import (
+	"fmt"
+	"io"
+	"os"
+)
+
+func main() {
+	data, _ := io.ReadAll(os.Stdin)
+	fmt.Println(len(data))
+}
+"""
+
+[[case]]
+input = "hello world\nbye\n"
+output = "2 3 16"
+
+[[case]]
+input = "one\n"
+output = "1 1 4"

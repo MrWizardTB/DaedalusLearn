@@ -1,0 +1,24 @@
+id = "py-fizzbuzz"
+title = "FizzBuzz"
+track = "Programming"
+language = "python"
+level = 1
+skills = ["loops", "conditionals", "modulo"]
+prompt = """
+Read n. For each number from 1 to n, print one line: Fizz if it divides by 3,
+Buzz if it divides by 5, FizzBuzz if it divides by both, else the number.
+"""
+hint = "Test divisibility by 15 first."
+starter = """
+n = int(input())
+for i in range(1, n + 1):
+    pass
+"""
+
+[[case]]
+input = "5\n"
+output = "1\n2\nFizz\n4\nBuzz"
+
+[[case]]
+input = "15\n"
+output = "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz"

@@ -1,0 +1,24 @@
+id = "py-word-frequency"
+title = "Most frequent words"
+track = "Data Science"
+language = "python"
+level = 2
+skills = ["dictionaries", "sorting", "strings"]
+prompt = """
+Read text until end of input. Count words (lower-case, letters only; anything
+else separates words). Print the three most frequent as `word count`, most
+frequent first; ties in alphabetical order.
+"""
+hint = "re.findall('[a-z]+', text.lower()), a dict of counts, then sort by (-count, word)."
+starter = """
+import sys
+text = sys.stdin.read()
+"""
+
+[[case]]
+input = "the cat and the hat and the bat\n"
+output = "the 3\nand 2\nbat 1"
+
+[[case]]
+input = "B a. b, A! c\nc\n"
+output = "a 2\nb 2\nc 2"

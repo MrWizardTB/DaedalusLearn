@@ -1,0 +1,26 @@
+id = "py-palindrome"
+title = "Palindrome check"
+track = "Programming"
+language = "python"
+level = 2
+skills = ["strings", "two-pointers"]
+prompt = """
+Read a line. Ignoring case and anything that is not a letter or digit, print
+yes if it reads the same backwards, else no.
+"""
+hint = "Keep only c.isalnum() characters, lower-cased, then compare with s[::-1]."
+starter = """
+line = input()
+"""
+
+[[case]]
+input = "A man, a plan, a canal: Panama\n"
+output = "yes"
+
+[[case]]
+input = "Daedalus\n"
+output = "no"
+
+[[case]]
+input = "No 'x' in Nixon\n"
+output = "yes"

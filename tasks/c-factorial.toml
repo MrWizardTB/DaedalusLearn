@@ -1,0 +1,31 @@
+id = "c-factorial"
+title = "Factorial"
+track = "Programming"
+language = "c"
+level = 1
+skills = ["loops", "integer-types"]
+prompt = """
+Read n (0 ≤ n ≤ 20) and print n! (it fits in an unsigned long long).
+"""
+hint = "Start from 1 and multiply; print with %llu."
+starter = """
+#include <stdio.h>
+
+int main(void) {
+    int n;
+    if (scanf("%d", &n) != 1) return 1;
+    return 0;
+}
+"""
+
+[[case]]
+input = "5\n"
+output = "120"
+
+[[case]]
+input = "0\n"
+output = "1"
+
+[[case]]
+input = "20\n"
+output = "2432902008176640000"

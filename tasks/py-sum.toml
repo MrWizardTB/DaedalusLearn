@@ -1,0 +1,26 @@
+id = "py-sum"
+title = "Add two numbers"
+track = "Programming"
+language = "python"
+level = 1
+skills = ["input", "arithmetic"]
+prompt = """
+Read two integers, one per line, and print their sum.
+"""
+hint = "input() returns text: turn it into a number with int(...)."
+starter = """
+a = int(input())
+# read b, then print a + b
+"""
+
+[[case]]
+input = "2\n3\n"
+output = "5"
+
+[[case]]
+input = "-7\n7\n"
+output = "0"
+
+[[case]]
+input = "1000000\n2345\n"
+output = "1002345"

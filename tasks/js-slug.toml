@@ -1,0 +1,22 @@
+id = "js-slug"
+title = "URL slug"
+track = "Web Development"
+language = "javascript"
+level = 2
+skills = ["strings", "regex"]
+prompt = """
+Read a title and print its URL slug: lower case, each run of characters that
+are not a-z or 0-9 becomes one hyphen, no hyphen at either end.
+"""
+hint = "toLowerCase(), replace(/[^a-z0-9]+/g, '-'), then trim hyphens with replace(/^-|-$/g, '')."
+starter = """
+const title = require("fs").readFileSync(0, "utf8").trim();
+"""
+
+[[case]]
+input = "Hello, World!\n"
+output = "hello-world"
+
+[[case]]
+input = "  Daedalus 4.1 -- Release Notes  \n"
+output = "daedalus-4-1-release-notes"

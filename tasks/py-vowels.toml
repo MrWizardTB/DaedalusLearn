@@ -1,0 +1,25 @@
+id = "py-vowels"
+title = "Count the vowels"
+track = "Programming"
+language = "python"
+level = 1
+skills = ["strings", "loops"]
+prompt = """
+Read a line and print how many vowels (a, e, i, o, u, either case) it has.
+"""
+hint = "Lower-case the line first, then test each character with `in 'aeiou'`."
+starter = """
+line = input()
+"""
+
+[[case]]
+input = "Hello World\n"
+output = "3"
+
+[[case]]
+input = "AEIOU and sometimes y\n"
+output = "10"
+
+[[case]]
+input = "rhythm\n"
+output = "0"

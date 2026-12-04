@@ -1,0 +1,26 @@
+id = "py-disk-units"
+title = "Human-readable sizes"
+track = "IT and Software"
+language = "python"
+level = 1
+skills = ["arithmetic", "formatting", "loops"]
+prompt = """
+Read a size in bytes and print it like `ls -h` with one decimal: B, KiB, MiB,
+GiB or TiB (1024 steps). Bytes below 1024 print as an integer with B.
+"""
+hint = "Divide by 1024 while the value is ≥ 1024 and there is a bigger unit."
+starter = """
+n = int(input())
+"""
+
+[[case]]
+input = "512\n"
+output = "512 B"
+
+[[case]]
+input = "1536\n"
+output = "1.5 KiB"
+
+[[case]]
+input = "5368709120\n"
+output = "5.0 GiB"

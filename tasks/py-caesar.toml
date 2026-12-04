@@ -1,0 +1,28 @@
+id = "py-caesar"
+title = "Caesar cipher"
+track = "Cyber Security"
+language = "python"
+level = 1
+skills = ["strings", "modulo", "ciphers"]
+prompt = """
+Read a shift k on the first line and a message on the second. Print the
+message with every letter shifted k places (wrapping, keeping case); other
+characters stay as they are. k may be negative.
+"""
+hint = "(ord(c) - base + k) % 26 + base, with base = ord('a') or ord('A')."
+starter = """
+k = int(input())
+msg = input()
+"""
+
+[[case]]
+input = "3\nHello, World!\n"
+output = "Khoor, Zruog!"
+
+[[case]]
+input = "-3\nKhoor, Zruog!\n"
+output = "Hello, World!"
+
+[[case]]
+input = "27\nxyz\n"
+output = "yza"

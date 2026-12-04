@@ -1,0 +1,31 @@
+id = "rust-fibonacci"
+title = "Fibonacci"
+track = "Programming"
+language = "rust"
+level = 2
+skills = ["loops", "integer-types", "recursion"]
+prompt = """
+Read n (0 ≤ n ≤ 90) and print the n-th Fibonacci number (F0 = 0, F1 = 1).
+"""
+hint = "A loop with two u64 variables is faster than recursion."
+starter = """
+use std::io::Read;
+
+fn main() {
+    let mut s = String::new();
+    std::io::stdin().read_to_string(&mut s).unwrap();
+    let n: u64 = s.trim().parse().unwrap();
+}
+"""
+
+[[case]]
+input = "10\n"
+output = "55"
+
+[[case]]
+input = "0\n"
+output = "0"
+
+[[case]]
+input = "90\n"
+output = "2880067194370816120"

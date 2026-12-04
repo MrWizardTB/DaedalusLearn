@@ -1,0 +1,25 @@
+id = "py-status-codes"
+title = "HTTP status summary"
+track = "IT and Software"
+language = "python"
+level = 2
+skills = ["parsing", "dictionaries", "logs"]
+prompt = """
+Read access-log lines until end of input; the status code is the second-last
+field. Print one line per class that occurs (2xx, 3xx, 4xx, 5xx) as
+`2xx 5`, in that order.
+"""
+hint = "line.split()[-2][0] gives the class digit."
+starter = """
+import sys
+for line in sys.stdin:
+    pass
+"""
+
+[[case]]
+input = "GET / 200 512\nGET /a 404 0\nGET /b 200 10\nPOST /c 500 0\n"
+output = "2xx 2\n4xx 1\n5xx 1"
+
+[[case]]
+input = "GET / 301 0\n"
+output = "3xx 1"
