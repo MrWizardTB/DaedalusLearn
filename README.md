@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../DaedalusRust/packaging/icons/daedalus-64.png" alt="" width="40" align="middle">&nbsp;
+  <img src="../../IDEs/DaedalusRust/packaging/icons/daedalus-64.png" alt="" width="40" align="middle">&nbsp;
   <b>Daedalus Learn</b>: programming tasks checked on your own computer.
 </p>
 
@@ -56,11 +56,11 @@ The language's own tool on your PATH: `python3` (`python` on Windows), `node`, `
 ## Build
 
 ```sh
-../DaedalusRust/scripts/cargo-safe build --release --offline   # ./target/release/daedalus-learn
-../DaedalusRust/scripts/cargo-safe test --offline              # runs every built-in task's reference solution
+../../IDEs/DaedalusRust/scripts/cargo-safe build --release --offline   # ./target/release/daedalus-learn
+../../IDEs/DaedalusRust/scripts/cargo-safe test --offline              # runs every built-in task's reference solution
 ```
 
-Learn uses `../DaedalusRust/crates/daedalus-{core,ui}` by path, like Daedalus HUB.
+Learn uses `../../IDEs/DaedalusRust/crates/daedalus-{core,ui}` by path, like Daedalus HUB.
 
 ## License
 
