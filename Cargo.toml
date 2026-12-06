@@ -18,8 +18,8 @@ path = "src/main.rs"
 [dependencies]
 # The IDE's own layers, for its theme, widgets and config folders. Built
 # without an edition feature (the all-languages layer), like Daedalus HUB.
-daedalus-core = { path = "../../IDEs/DaedalusRust/crates/daedalus-core" }
-daedalus-ui = { path = "../../IDEs/DaedalusRust/crates/daedalus-ui" }
+daedalus-core = { path = "../../IDEs/DaedalusIDEA/crates/daedalus-core" }
+daedalus-ui = { path = "../../IDEs/DaedalusIDEA/crates/daedalus-ui" }
 eframe = "0.37"
 egui = "0.37"
 # Skills memory (already on the approved list: the IDEs' Database window uses it).
